@@ -1,7 +1,7 @@
 # Functional Requirements
 * The application should be able to connect to the car.
 * The application should let the user control the car.
-* * Test
+ * test
 
 # Non-Functional Requirements
 * The application should establish a connection to the car in less than 15 seconds in 90% of the cases.
