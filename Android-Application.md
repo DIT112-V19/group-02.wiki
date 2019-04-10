@@ -1,8 +1,8 @@
 # Functional Requirements
-1. The application shall be able to connect to the car.
-2. The application shall let the user control the car.
-    i. The application shall let the user control the car speed.
-    ii. The application shall let the user steer the car.
+_1. The application shall be able to connect to the car.
+_2. The application shall let the user control the car.__
+__i. The application shall let the user control the car speed.
+
 
 # Non-Functional Requirements
 * The application shall establish a connection to the car in less than 15 seconds in 90% of the cases.
