@@ -1,7 +1,10 @@
 # Functional Requirements
-* The car shall be able to (some extent) bump into objects without taking damage.
-* The chassi shall not hinder the functionality of the cars sensors.
+1. The chassi should be able to resist and protect the car from light collisions.
+2. The chassi should not hinder the functionality of the cars sensors.
+3. The chassi should be able to resist mild natural elements like water.
+4. The chassi should be able to be securely mounted, but also removable from the car.
 
 # Non-functional Requirements
-* The car chassi shall prevent the car from taking damage from collisions at speeds below 10km/h in 95% of the cases.
-* The car chassi shall make sure the car is aesthetically pleasing to look at for at least 50% of the stakeholders.
+1. The car chassi should offer enough protection to resist collisions at speeds below 10km/h in 95% of the cases.
+2. The car chassi shall make sure the car is aesthetically pleasing to look at for at least 50% of the stakeholders.
+3. The chassi should be able to be successfully mounted onto the car by 75% of the stakeholders.
