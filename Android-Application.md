@@ -3,7 +3,7 @@
 2. The application shall let the user control the car.
    1. The application shall let the user control the car speed.
    2. The application shall let the user steer the car.
-
+3. The application should be able to request current location to the car.
 
 # Non-Functional Requirements
 1. The application shall establish a connection to the car in less than 15 seconds in 90% of the cases.
