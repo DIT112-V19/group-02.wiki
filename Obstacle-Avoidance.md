@@ -2,7 +2,7 @@
 1. The car should be able to detect an obstacle and avoid the obstacle.
 2. The car should be able to decrease the speed if it detects an obstacle.
 3. The car should be able to continue with its original task, if it fails to avoid an obstacle but then later is manually unstuck.
-4. The car should be able to continue with its original task, after recognizing an obstacle and proceeding with the avoid maneuver.
+4. The car should be able to continue with its original task, after recognizing an obstacle and proceeding with the avoid manoeuvre.
 
 
 # Non-Functional Requirement
