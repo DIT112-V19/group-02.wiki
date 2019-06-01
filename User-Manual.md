@@ -31,3 +31,6 @@ Also, during our design process, we stumbled upon certain features that would be
 
 ## Guide
 
+![Screenshot_1](https://user-images.githubusercontent.com/43146257/58753616-35a46980-84c2-11e9-93f4-8d324da21d55.png)
+![Screenshot_2](https://user-images.githubusercontent.com/43146257/58753617-3a691d80-84c2-11e9-856a-fac05dc86595.png)
+![Screenshot_3](https://user-images.githubusercontent.com/43146257/58753618-3c32e100-84c2-11e9-8e6b-cf69d6fd1916.png)
