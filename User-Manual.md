@@ -1,4 +1,4 @@
-### Content
+# Content
 * Purpose
 * Audience
 * Scope
