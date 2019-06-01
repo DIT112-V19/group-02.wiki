@@ -30,7 +30,12 @@ Also, during our design process, we stumbled upon certain features that would be
 3.	Visual alert represented as a red LED from the vehicle, upon detecting a RFID tag.
 
 ## Guide
-  ### 1 - Bluetooth Connection
+  ### Bluetooth Connection
 ![Screenshot_1](https://user-images.githubusercontent.com/43146257/58753616-35a46980-84c2-11e9-93f4-8d324da21d55.png)
 ![Screenshot_2](https://user-images.githubusercontent.com/43146257/58753617-3a691d80-84c2-11e9-856a-fac05dc86595.png)
 ![Screenshot_3](https://user-images.githubusercontent.com/43146257/58753618-3c32e100-84c2-11e9-8e6b-cf69d6fd1916.png)
+  ### Controls & Map
+![Screenshot_4](https://user-images.githubusercontent.com/43146257/58753959-eb25eb80-84c7-11e9-85b1-da49dbcb7265.png)
+![Screenshot_5](https://user-images.githubusercontent.com/43146257/58753960-eb25eb80-84c7-11e9-8955-68268716f69b.png)
+![Screenshot_6](https://user-images.githubusercontent.com/43146257/58753961-eb25eb80-84c7-11e9-937e-0f5f17d33cd8.png)
+![Screenshot_7](https://user-images.githubusercontent.com/43146257/58753962-eb25eb80-84c7-11e9-9e9c-e228bfb69835.png)
