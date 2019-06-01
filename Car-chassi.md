@@ -8,3 +8,6 @@
 1. The car chassi should offer enough protection to resist collisions at speeds below 10km/h in 95% of the cases.
 2. The car chassi shall make sure the car is aesthetically pleasing to look at for at least 50% of the stakeholders.
 3. The chassi should be able to be successfully mounted onto the car by 75% of the stakeholders.
+
+# Example
+The car is driving outside. It then starts to drizzle, but the car continues to function.
