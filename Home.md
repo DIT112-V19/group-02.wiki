@@ -1,3 +1,9 @@
-# Welcome to the Group-02 Wiki!
-* This page provides the Wikis of milestones which are listed on the right side.
-* The page will be updated as the project gets refined.
+# SafeSweeper
+The SafeSweeper team consists of:
+* Adam Klevfors
+* August Axelsson
+* Eyuell Hailemichael Gebremedhin
+* Hannah Maltkvist
+* Marcus Aronsson
+* Oskar Lundberg
+* Sebastian Baszczynski
