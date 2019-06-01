@@ -41,12 +41,23 @@ Also, during our design process, we stumbled upon certain features that would be
 ![Screenshot_7](https://user-images.githubusercontent.com/43146257/58753962-eb25eb80-84c7-11e9-9e9c-e228bfb69835.png)
 
 ## Getting Started (Developers)
+
 * Setup the Android environment
+
+
    1. Install the IDE for the Android application, [Android Studio](https://developer.android.com/studio)
+
    2. Install the necessary libraries, first being [GSON](https://github.com/google/gson)- A Java serialization/deserialization library to convert Java Objects into JSON and back
+
    3. Install [Google Maps SDK](https://developers.google.com/maps/documentation/android-sdk/intro) - To implement a google map in application
+
    4. Install [Mockito](https://site.mockito.org/) - Mocking framework for java unit tests
+
 * Setup the Arduino environment
+
+
    1. Install the IDE for the Ardunio application, [Arduino IDE](https://www.arduino.cc/en/main/software)
+
    2. Install the necessary libraries, first being [smartcar](https://github.com/platisd/smartcar_shield)- Library for Arduino based vehicles
+
    3. Install [RFID-RC522](https://github.com/song940/RFID-RC522) - Library for the RFID-reader
