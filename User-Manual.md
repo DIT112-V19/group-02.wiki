@@ -29,3 +29,5 @@ Also, during our design process, we stumbled upon certain features that would be
 2.	Sound alert from the vehicle, upon detecting a RFID tag.
 3.	Visual alert represented as a red LED from the vehicle, upon detecting a RFID tag.
 
+## Guide
+
